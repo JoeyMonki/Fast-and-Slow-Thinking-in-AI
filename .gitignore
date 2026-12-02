@@ -1,0 +1,38 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Large datasets, model checkpoints, and raw training runs
+data/
+runs/
+*.pt
+*.pth
+*.bin
+*.parquet
+*.safetensors
+*.ckpt
+
+# Local-only Chinese reading copy & heavy standalone HTML/archive bundles
+docs/paper_zh.md
+docs/paper_zh.html
+paper/paper.html
+paper/arxiv_submission.tar.gz
+
+# LaTeX build artifacts
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.blg
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

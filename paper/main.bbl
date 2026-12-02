@@ -1,0 +1,169 @@
+\begin{thebibliography}{20}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Bae et~al.(2025)Bae, Kim, Bayat, Kim, Ha, Schuster, Fisch,
+  Harutyunyan, Ji, Courville, and Yun]{bae2025mor}
+Sangmin Bae, Yujin Kim, Reza Bayat, Sungnyun Kim, Jiyoun Ha, Tal Schuster, Adam
+  Fisch, Hrayr Harutyunyan, Ziwei Ji, Aaron Courville, and Se-Young Yun.
+\newblock {Mixture-of-Recursions}: Learning dynamic recursive depths for
+  adaptive token-level computation.
+\newblock In \emph{Advances in Neural Information Processing Systems
+  (NeurIPS)}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2507.10524}.
+
+\bibitem[Chen et~al.(2026)Chen, Li, Huang, Yin, Shang, and
+  Qin]{chen2026loopmoe}
+Wenkai Chen, Tianshu Li, Wenyong Huang, Yichun Yin, Lifeng Shang, and Chengwei
+  Qin.
+\newblock {LoopMoE}: Unifying iterative computation with {Mixture-of-Experts}
+  for language modeling.
+\newblock \emph{arXiv preprint arXiv:2606.04438}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2606.04438}.
+
+\bibitem[Dehghani et~al.(2019)Dehghani, Gouws, Vinyals, Uszkoreit, and
+  Kaiser]{dehghani2019universal}
+Mostafa Dehghani, Stephan Gouws, Oriol Vinyals, Jakob Uszkoreit, and {\L}ukasz
+  Kaiser.
+\newblock {Universal Transformers}.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}, 2019.
+\newblock URL \url{https://arxiv.org/abs/1807.03819}.
+
+\bibitem[Fedus et~al.(2022)Fedus, Zoph, and Shazeer]{fedus2022switch}
+William Fedus, Barret Zoph, and Noam Shazeer.
+\newblock {Switch Transformers}: Scaling to trillion parameter models with
+  simple and efficient sparsity.
+\newblock \emph{Journal of Machine Learning Research (JMLR)}, 23\penalty0
+  (120):\penalty0 1--39, 2022.
+\newblock URL \url{https://arxiv.org/abs/2101.03961}.
+
+\bibitem[Graves(2016)]{graves2016adaptive}
+Alex Graves.
+\newblock Adaptive computation time for recurrent neural networks.
+\newblock \emph{arXiv preprint arXiv:1603.08983}, 2016.
+\newblock URL \url{https://arxiv.org/abs/1603.08983}.
+
+\bibitem[He et~al.(2026)He, Li, Chang, Meng, Yin, and Liu]{he2026loom}
+Di~He, Pengxiang Li, Da~Chang, Qingyan Meng, Lu~Yin, and Shiwei Liu.
+\newblock Looping beyond twice: A scalable recipe for looped
+  {Mixture-of-Experts}.
+\newblock \emph{arXiv preprint arXiv:2610.01153}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2610.01153}.
+
+\bibitem[Hoffmann et~al.(2022)Hoffmann, Borgeaud, Mensch, Buchatskaya, Cai,
+  Rutherford, Casas, Hendricks, Welbl, Clark, et~al.]{hoffmann2022training}
+Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, Elena Buchatskaya, Trevor
+  Cai, Eliza Rutherford, Diego de~Las Casas, Lisa~Anne Hendricks, Johannes
+  Welbl, Aidan Clark, et~al.
+\newblock Training compute-optimal large language models.
+\newblock In \emph{Advances in Neural Information Processing Systems
+  (NeurIPS)}, volume~35, 2022.
+\newblock URL \url{https://arxiv.org/abs/2203.15556}.
+
+\bibitem[Jin et~al.(2025)Jin, Zhu, Yuan, and Yan]{jin2025moepp}
+Peng Jin, Bo~Zhu, Li~Yuan, and Shuicheng Yan.
+\newblock {MoE++}: Accelerating {Mixture-of-Experts} methods with
+  zero-computation experts.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2410.07348}.
+
+\bibitem[Kahneman(2011)]{kahneman2011thinking}
+Daniel Kahneman.
+\newblock \emph{Thinking, Fast and Slow}.
+\newblock Farrar, Straus and Giroux, 2011.
+
+\bibitem[Penedo et~al.(2024)Penedo, Kydl{\'\i}{\v{c}}ek, Ben~Allal, Lozhkov,
+  Mitchell, Raffel, Von~Werra, and Wolf]{penedo2024fineweb}
+Guilherme Penedo, Hynek Kydl{\'\i}{\v{c}}ek, Loubna Ben~Allal, Anton Lozhkov,
+  Margaret Mitchell, Colin Raffel, Leandro Von~Werra, and Thomas Wolf.
+\newblock The {FineWeb} datasets: Decanting the web for the finest text data at
+  scale.
+\newblock In \emph{Advances in Neural Information Processing Systems (NeurIPS)
+  Datasets and Benchmarks Track}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2406.17557}.
+
+\bibitem[Raposo et~al.(2024)Raposo, Ritter, Richards, Lillicrap, Humphreys, and
+  Santoro]{raposo2024mixture}
+David Raposo, Sam Ritter, Blake Richards, Timothy Lillicrap, Peter~Conway
+  Humphreys, and Adam Santoro.
+\newblock {Mixture-of-Depths}: Dynamically allocating compute in
+  {Transformer}-based language models.
+\newblock \emph{arXiv preprint arXiv:2404.02258}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2404.02258}.
+
+\bibitem[Shazeer(2020)]{shazeer2020glu}
+Noam Shazeer.
+\newblock {GLU} variants improve {Transformer}.
+\newblock \emph{arXiv preprint arXiv:2002.05202}, 2020.
+\newblock URL \url{https://arxiv.org/abs/2002.05202}.
+
+\bibitem[Shazeer et~al.(2017)Shazeer, Mirhoseini, Maziarz, Davis, Le, Hinton,
+  and Dean]{shazeer2017outrageously}
+Noam Shazeer, Azalia Mirhoseini, Krzysztof Maziarz, Andy Davis, Quoc Le,
+  Geoffrey Hinton, and Jeff Dean.
+\newblock Outrageously large neural networks: The sparsely-gated
+  {Mixture-of-Experts} layer.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}, 2017.
+\newblock URL \url{https://arxiv.org/abs/1701.06538}.
+
+\bibitem[Su et~al.(2024)Su, Ahmed, Lu, Pan, Bo, and Liu]{su2024roformer}
+Jianlin Su, Murtadha Ahmed, Yu~Lu, Shengfeng Pan, Wen Bo, and Yunfeng Liu.
+\newblock {RoFormer}: Enhanced {Transformer} with rotary position embedding.
+\newblock \emph{Neurocomputing}, 568:\penalty0 127063, 2024.
+\newblock URL \url{https://arxiv.org/abs/2104.09864}.
+
+\bibitem[Tian et~al.(2026)Tian, Lu, Wu, Zou, Hu, Wang, and
+  Sun]{tian2026looptitan}
+Zichen Tian, Yudong Lu, Xuansheng Wu, Na~Zou, Xia Hu, Guanchu Wang, and Qianru
+  Sun.
+\newblock {LoopTitan}: What does parameter revisit buy a {Mixture-of-Experts}?
+\newblock \emph{arXiv preprint arXiv:2611.34821}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2611.34821}.
+
+\bibitem[Vaswani et~al.(2017)Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez,
+  Kaiser, and Polosukhin]{vaswani2017attention}
+Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones,
+  Aidan~N. Gomez, {\L}ukasz Kaiser, and Illia Polosukhin.
+\newblock Attention is all you need.
+\newblock In \emph{Advances in Neural Information Processing Systems
+  (NeurIPS)}, volume~30, 2017.
+\newblock URL \url{https://arxiv.org/abs/1706.03762}.
+
+\bibitem[Wang et~al.(2025{\natexlab{a}})Wang, Sun, Xie, Li, Zhu, Yang, Zhao,
+  Han, Kang, Wang, Okazaki, and Xu]{wang2025hmoe}
+An~Wang, Xingwu Sun, Ruobing Xie, Shuaipeng Li, Jiaqi Zhu, Zhen Yang, Pinxue
+  Zhao, Weidong Han, Zhanhui Kang, Di~Wang, Naoaki Okazaki, and Cheng-Zhong Xu.
+\newblock {HMoE}: Heterogeneous {Mixture of Experts} for language modeling.
+\newblock In \emph{Proceedings of the Conference on Empirical Methods in
+  Natural Language Processing (EMNLP)}, 2025{\natexlab{a}}.
+\newblock URL \url{https://arxiv.org/abs/2408.10681}.
+
+\bibitem[Wang et~al.(2024)Wang, Gao, Zhao, Sun, and Dai]{wang2024auxiliary}
+Lean Wang, Huazuo Gao, Chenggang Zhao, Xu~Sun, and Damai Dai.
+\newblock Auxiliary-loss-free load balancing strategy for {Mixture-of-Experts}.
+\newblock \emph{arXiv preprint arXiv:2408.15664}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2408.15664}.
+
+\bibitem[Wang et~al.(2025{\natexlab{b}})Wang, Pan, Yao, Csord{\'a}s, Li, Yin,
+  Wu, Zhang, Li, and Liu]{wang2025coe}
+Zihan Wang, Rui Pan, Jiarui Yao, R{\'o}bert Csord{\'a}s, Linjie Li, Lu~Yin,
+  Jiajun Wu, Tong Zhang, Manling Li, and Shiwei Liu.
+\newblock {Chain-of-Experts}: Unlocking the communication power of
+  {Mixture-of-Experts} models.
+\newblock \emph{arXiv preprint arXiv:2506.18945}, 2025{\natexlab{b}}.
+\newblock URL \url{https://arxiv.org/abs/2506.18945}.
+
+\bibitem[Zhang and Sennrich(2019)]{zhang2019root}
+Biao Zhang and Rico Sennrich.
+\newblock Root mean square layer normalization.
+\newblock In \emph{Advances in Neural Information Processing Systems
+  (NeurIPS)}, volume~32, 2019.
+\newblock URL \url{https://arxiv.org/abs/1910.07467}.
+
+\end{thebibliography}
